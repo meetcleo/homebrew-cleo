@@ -6,14 +6,14 @@ require_relative "../download_strategy"
 class Cleo < Formula
   desc "Cleo CLI - do stuff faster"
   homepage "https://github.com/meetcleo/cleo-cli"
-  version "1.87.2"
+  version "1.88.0"
 
   depends_on "frpc"
 
   on_macos do
     on_intel do
-      url "https://github.com/meetcleo/cleo-cli/releases/download/v1.87.2/cleo_1.87.2_darwin_amd64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "760f203523ec77f07a8ec5c57ea0f591c46cc384cdf3209a781804472a33999f"
+      url "https://github.com/meetcleo/cleo-cli/releases/download/v1.88.0/cleo_1.88.0_darwin_amd64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "d886a01487f226b476f9f8a88ca2ee0ea17f7a55e4bdf3cb0fea88e3b8c8752f"
 
       def install
         bin.install "cleo"
@@ -23,8 +23,8 @@ class Cleo < Formula
       end
     end
     on_arm do
-      url "https://github.com/meetcleo/cleo-cli/releases/download/v1.87.2/cleo_1.87.2_darwin_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "79f28b11e53da4f7706f5242b217d7981075d95be9499e37e750c60778432b85"
+      url "https://github.com/meetcleo/cleo-cli/releases/download/v1.88.0/cleo_1.88.0_darwin_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "028528549434435b590d43fb68ca9a43496b1b612be6f5bf7e907424458bc600"
 
       def install
         bin.install "cleo"
@@ -38,8 +38,8 @@ class Cleo < Formula
   on_linux do
     on_intel do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/meetcleo/cleo-cli/releases/download/v1.87.2/cleo_1.87.2_linux_amd64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-        sha256 "9c9c68c9b191652706f20c64d35d2c6867a21be488f4f7fa8b1f2cd97b7fbaa5"
+        url "https://github.com/meetcleo/cleo-cli/releases/download/v1.88.0/cleo_1.88.0_linux_amd64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+        sha256 "dd7a99aaeeba21362e531cc94399146440dfd37249e98fd3d7d4205adc40581c"
 
         def install
           bin.install "cleo"
@@ -51,8 +51,8 @@ class Cleo < Formula
     end
     on_arm do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/meetcleo/cleo-cli/releases/download/v1.87.2/cleo_1.87.2_linux_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-        sha256 "2d8b3e5d1d7c3c668b1cab8cea2ca8052eca5852363c204e06143bde82771218"
+        url "https://github.com/meetcleo/cleo-cli/releases/download/v1.88.0/cleo_1.88.0_linux_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+        sha256 "fc394e10e69892130493c85f4e1405ae271efbb037be89d879ab95f8ad698bdb"
 
         def install
           bin.install "cleo"
